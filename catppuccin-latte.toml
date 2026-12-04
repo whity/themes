@@ -1,0 +1,557 @@
+# Catppuccin Latte for Resterm
+# https://github.com/catppuccin/catppuccin — Latte palette
+#
+# A complete light theme: every style that carries a colour in the built-in
+# (dark) default theme is overridden here, so no dark-theme text leaks through.
+# The `light` tag also switches Resterm to its light appearance: non-faint
+# inactive text, the `github` syntax style and the light stats/timeline palettes.
+#
+# Readability notes (Latte accents are mid-luminance, so text-on-light uses
+# darkened variants of the same hue):
+#   blue-ink  #1a56d0   blue    #1e66f5
+#   green-ink #27661a   green   #2e741f   (base #40a02b for fills only)
+#   teal-ink  #106a6f   peach-ink #b34808  yellow-ink #8a5810
+#   red       #d20f39   maroon-ink #bf3547  mauve #8839ef  sapphire-ink #0a6a9e
+# Text ramp: text #4c4f69, subtext1 #5c5f77, subtext0 #6c6f85,
+# overlay2 #7c7f93, overlay1 #8c8fa1, overlay0 #9ca0b0,
+# surface2 #acb0be, surface1 #bcc0cc, surface0 #ccd0da,
+# crust #dce0e8, mantle #e6e9ef, base #eff1f5.
+
+[metadata]
+name = "Catppuccin Latte"
+description = "Soft pastel light palette with high-contrast text (Catppuccin Latte)"
+author = "whity"
+version = "1.0.0"
+tags = ["light", "contrast"]
+
+# --- Header -------------------------------------------------------------
+# The header band keeps the terminal background, so every colour below is
+# measured against base #eff1f5.
+
+[styles.header]
+foreground = "#4c4f69"
+
+[styles.header_title]
+foreground = "#1a56d0"
+bold = true
+
+[styles.header_value]
+foreground = "#4c4f69"
+
+[styles.header_label]
+foreground = "#5c5f77"
+
+[styles.header_icon]
+foreground = "#1a56d0"
+
+[styles.header_help]
+foreground = "#1a56d0"
+bold = true
+
+[styles.header_warn]
+foreground = "#b34808"
+
+[styles.header_separator]
+foreground = "#9ca0b0"
+
+[styles.header_brand]
+foreground = "#eff1f5"
+background = "#1e66f5"
+bold = true
+
+# --- Frame and pane borders --------------------------------------------
+# Unfocused panes stay neutral; the focused pane picks up its accent from
+# [colors].pane_border_focus_*.
+
+[styles.app_frame]
+border_color = "#ccd0da"
+
+[styles.browser_border]
+foreground = "#4c4f69"
+border_color = "#acb0be"
+
+[styles.editor_border]
+border_color = "#9ca0b0"
+
+[styles.response_border]
+border_color = "#acb0be"
+
+[styles.pane_divider]
+foreground = "#9ca0b0"
+
+[styles.pane_title]
+foreground = "#6c6f85"
+bold = true
+
+[styles.pane_title_file]
+foreground = "#1a56d0"
+bold = true
+
+[styles.pane_title_requests]
+foreground = "#106a6f"
+bold = true
+
+[styles.pane_title_editor]
+foreground = "#8839ef"
+bold = true
+
+[styles.pane_title_response]
+foreground = "#27661a"
+bold = true
+
+# --- Navigator (sidebar) ------------------------------------------------
+
+[styles.navigator_title]
+foreground = "#4c4f69"
+
+[styles.navigator_title_selected]
+foreground = "#4c4f69"
+background = "#ccd0da"
+bold = true
+
+[styles.navigator_subtitle]
+foreground = "#6c6f85"
+
+[styles.navigator_subtitle_selected]
+foreground = "#5c5f77"
+background = "#ccd0da"
+
+[styles.navigator_badge]
+bold = true
+
+[styles.navigator_tag]
+foreground = "#6c6f85"
+
+# --- Tabs, notifications, status text -----------------------------------
+
+[styles.tabs]
+foreground = "#6c6f85"
+
+[styles.tab_active]
+foreground = "#eff1f5"
+background = "#1e66f5"
+bold = true
+
+[styles.tab_inactive]
+foreground = "#6c6f85"
+
+[styles.notification]
+foreground = "#4c4f69"
+background = "#dce0e8"
+
+[styles.error]
+foreground = "#d20f39"
+
+[styles.success]
+foreground = "#27661a"
+
+[styles.command_divider]
+foreground = "#acb0be"
+bold = true
+
+# --- Command bar --------------------------------------------------------
+
+[styles.command_bar]
+foreground = "#4c4f69"
+background = "#e6e9ef"
+
+[styles.command_bar_hint]
+foreground = "#1a56d0"
+bold = true
+
+# --- Legacy status bar styles ------------------------------------------
+
+[styles.status_bar]
+foreground = "#5c5f77"
+
+[styles.status_bar_info]
+foreground = "#5c5f77"
+
+[styles.status_bar_key]
+foreground = "#b34808"
+bold = true
+
+[styles.status_bar_value]
+foreground = "#4c4f69"
+
+# --- Lists (history, pickers) ------------------------------------------
+
+[styles.list_item_title]
+foreground = "#4c4f69"
+
+[styles.list_item_description]
+foreground = "#6c6f85"
+
+[styles.list_item_selected_title]
+foreground = "#4c4f69"
+background = "#ccd8fa"
+bold = true
+
+[styles.list_item_selected_description]
+foreground = "#4c4f69"
+background = "#ccd8fa"
+
+[styles.list_item_dimmed_title]
+foreground = "#8c8fa1"
+
+[styles.list_item_dimmed_description]
+foreground = "#9ca0b0"
+
+[styles.list_item_filter_match]
+foreground = "#1a56d0"
+underline = true
+
+# --- Response panes -----------------------------------------------------
+
+[styles.response_content]
+foreground = "#4c4f69"
+
+[styles.response_content_raw]
+foreground = "#1a56d0"
+
+[styles.response_content_headers]
+foreground = "#106a6f"
+
+[styles.response_selection]
+background = "#ccd0da"
+
+[styles.response_search_highlight]
+foreground = "#4c4f69"
+background = "#ccd8fa"
+
+[styles.response_search_highlight_active]
+foreground = "#4c4f69"
+background = "#f6e2c1"
+bold = true
+
+[styles.response_cursor]
+foreground = "#6c6f85"
+bold = true
+
+# --- CLI run picker -----------------------------------------------------
+
+[styles.cli_run_picker]
+foreground = "#4c4f69"
+
+[styles.cli_run_picker_selected]
+foreground = "#4c4f69"
+background = "#ccd8fa"
+bold = true
+
+[styles.cli_run_picker_cursor]
+foreground = "#1a56d0"
+
+[styles.cli_run_picker_cursor_selected]
+foreground = "#4c4f69"
+background = "#ccd8fa"
+
+# --- Editor hints and diagnostics --------------------------------------
+
+[styles.editor_hint_box]
+foreground = "#4c4f69"
+background = "#e8eefc"
+border_color = "#1e66f5"
+
+[styles.editor_hint_item]
+foreground = "#4c4f69"
+
+[styles.editor_hint_selected]
+foreground = "#4c4f69"
+background = "#ccd8fa"
+bold = true
+
+[styles.editor_hint_annotation]
+foreground = "#6c6f85"
+
+[styles.editor_diagnostic_warning]
+foreground = "#8a5810"
+underline = true
+
+[styles.editor_diagnostic_error]
+foreground = "#d20f39"
+underline = true
+
+# --- Explain view -------------------------------------------------------
+
+[styles.explain_label]
+foreground = "#1a56d0"
+bold = true
+
+[styles.explain_value]
+foreground = "#4c4f69"
+
+[styles.explain_muted]
+foreground = "#6c6f85"
+
+[styles.explain_section_title]
+foreground = "#1a56d0"
+bold = true
+
+[styles.explain_section_border]
+foreground = "#bcc0cc"
+
+[styles.explain_badge_ready]
+foreground = "#eff1f5"
+background = "#2e741f"
+bold = true
+
+[styles.explain_badge_skipped]
+foreground = "#eff1f5"
+background = "#b34808"
+bold = true
+
+[styles.explain_badge_error]
+foreground = "#eff1f5"
+background = "#d20f39"
+bold = true
+
+[styles.explain_stage_ok]
+foreground = "#27661a"
+bold = true
+
+[styles.explain_stage_skipped]
+foreground = "#b34808"
+bold = true
+
+[styles.explain_stage_error]
+foreground = "#d20f39"
+bold = true
+
+[styles.explain_change_add]
+foreground = "#27661a"
+bold = true
+
+[styles.explain_change_remove]
+foreground = "#d20f39"
+bold = true
+
+[styles.explain_change_update]
+foreground = "#1a56d0"
+bold = true
+
+[styles.explain_warning]
+foreground = "#b34808"
+bold = true
+
+# --- WebSocket / SSE transcript and console -----------------------------
+
+[styles.stream_content]
+foreground = "#4c4f69"
+
+[styles.stream_timestamp]
+foreground = "#6c6f85"
+
+[styles.stream_direction_send]
+foreground = "#d20f39"
+bold = true
+
+[styles.stream_direction_receive]
+foreground = "#27661a"
+bold = true
+
+[styles.stream_direction_info]
+foreground = "#b34808"
+bold = true
+
+[styles.stream_event_name]
+foreground = "#1a56d0"
+bold = true
+
+[styles.stream_data]
+foreground = "#4c4f69"
+
+[styles.stream_binary]
+foreground = "#b34808"
+
+[styles.stream_summary]
+foreground = "#6c6f85"
+italic = true
+
+[styles.stream_error]
+foreground = "#d20f39"
+bold = true
+
+[styles.stream_console_title]
+foreground = "#1a56d0"
+bold = true
+
+[styles.stream_console_mode]
+foreground = "#106a6f"
+bold = true
+
+[styles.stream_console_status]
+foreground = "#b34808"
+
+[styles.stream_console_prompt]
+foreground = "#1a56d0"
+bold = true
+
+[styles.stream_console_input]
+foreground = "#4c4f69"
+background = "#e6e9ef"
+border_color = "#ccd0da"
+
+[styles.stream_console_input_focused]
+foreground = "#4c4f69"
+background = "#eff1f5"
+border_color = "#1e66f5"
+
+# --- Shared colours: panes, git, methods, modals -----------------------
+
+[colors]
+pane_border_focus_file = "#1e66f5"
+pane_border_focus_requests = "#179299"
+pane_border_focus_editor = "#8839ef"
+pane_border_focus_response = "#2e741f"
+pane_active_foreground = "#4c4f69"
+modal_backdrop = "#acb0be"
+modal_input_background = "#ccd0da"
+modal_option = "#6c6f85"
+git_branch = "#8839ef"
+git_modified = "#8a5810"
+git_added = "#27661a"
+git_untracked = "#106a6f"
+git_deleted = "#d20f39"
+git_renamed = "#1a56d0"
+git_conflict = "#b34808"
+method_get = "#27661a"
+method_post = "#1a56d0"
+method_put = "#b34808"
+method_patch = "#106a6f"
+method_delete = "#d20f39"
+method_head = "#5c5f77"
+method_options = "#8839ef"
+method_grpc = "#0a6a9e"
+method_ws = "#bf3547"
+method_default = "#5c5f77"
+
+# --- Segmented status bar ----------------------------------------------
+# Light text on Latte colour chips; neutral segments are dark-on-surface so
+# they stay readable on a light terminal.
+
+[status_bar]
+base = "#e6e9ef"
+
+[status_bar.info]
+foreground = "#eff1f5"
+background = "#1e66f5"
+
+[status_bar.warn]
+foreground = "#eff1f5"
+background = "#b34808"
+
+[status_bar.error]
+foreground = "#eff1f5"
+background = "#d20f39"
+
+[status_bar.success]
+foreground = "#eff1f5"
+background = "#2e741f"
+
+[status_bar.tests_pass]
+foreground = "#eff1f5"
+background = "#106a6f"
+
+[status_bar.tests_fail]
+foreground = "#eff1f5"
+background = "#bf3547"
+
+[status_bar.tests_error]
+foreground = "#eff1f5"
+background = "#8839ef"
+
+[status_bar.file]
+foreground = "#4c4f69"
+background = "#ccd0da"
+
+[status_bar.focus]
+foreground = "#4c4f69"
+background = "#ccd0da"
+
+[status_bar.mode]
+foreground = "#4c4f69"
+background = "#ccd0da"
+
+[status_bar.editor]
+foreground = "#4c4f69"
+background = "#ccd0da"
+
+[status_bar.mock]
+foreground = "#eff1f5"
+background = "#106a6f"
+
+[status_bar.record]
+foreground = "#eff1f5"
+background = "#8839ef"
+
+[status_bar.zoom]
+foreground = "#eff1f5"
+background = "#1e66f5"
+
+[status_bar.minimized]
+foreground = "#eff1f5"
+background = "#2e741f"
+
+[status_bar.version]
+foreground = "#5c5f77"
+background = "#e6e9ef"
+
+[status_bar.user]
+foreground = "#4c4f69"
+background = "#ccd0da"
+
+[status_bar.host]
+foreground = "#4c4f69"
+background = "#dce0e8"
+
+# --- Editor metadata (.http, .rest, .rts) -------------------------------
+
+[editor_metadata]
+comment_marker = "#6c6f85"
+directive_default = "#1a56d0"
+value = "#106a6f"
+setting_key = "#b34808"
+setting_value = "#8a5810"
+request_line = "#d20f39"
+request_separator = "#1a56d0"
+rts_keyword_default = "#1a56d0"
+rts_keyword_decl = "#8839ef"
+rts_keyword_control = "#b34808"
+rts_keyword_literal = "#27661a"
+rts_keyword_logical = "#d20f39"
+rts_function = "#0a6a9e"
+
+[editor_metadata.directive_colors]
+graphql = "#8839ef"
+script = "#0a6a9e"
+setting = "#b34808"
+timeout = "#b34808"
+workflow = "#106a6f"
+custom = "#b34808"
+
+# --- Command bar keycap chips ------------------------------------------
+
+[[command_segments]]
+background = "#dce0e8"
+key = "#1a56d0"
+text = "#5c5f77"
+
+[[command_segments]]
+background = "#dce0e8"
+key = "#8839ef"
+text = "#5c5f77"
+
+[[command_segments]]
+background = "#dce0e8"
+key = "#106a6f"
+text = "#5c5f77"
+
+[[command_segments]]
+background = "#dce0e8"
+key = "#b34808"
+text = "#5c5f77"
+
+[[command_segments]]
+background = "#dce0e8"
+key = "#27661a"
+text = "#5c5f77"
