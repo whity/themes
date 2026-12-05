@@ -77,7 +77,7 @@ border_color = "#9ca0b0"
 border_color = "#acb0be"
 
 [styles.pane_divider]
-foreground = "#9ca0b0"
+foreground = "#8c8fa1"
 
 [styles.pane_title]
 foreground = "#6c6f85"
@@ -128,12 +128,12 @@ foreground = "#6c6f85"
 foreground = "#6c6f85"
 
 [styles.tab_active]
-foreground = "#eff1f5"
-background = "#1e66f5"
+foreground = "#1a56d0"
+background = "#ccd8fa"
 bold = true
 
 [styles.tab_inactive]
-foreground = "#6c6f85"
+foreground = "#31334a"
 
 [styles.notification]
 foreground = "#4c4f69"
