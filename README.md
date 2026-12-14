@@ -38,7 +38,7 @@ Themes for [**leaf**](https://github.com/rivolink/leaf), the terminal Markdown p
 
 Covers every color key leaf exposes (`[ui]`, `[markdown]` and `[diff]`), on the `arctic` base with the light `InspiredGitHub` syntax style for code blocks (leaf can't load `.tmTheme` files).
 
-Official Latte colors are used wherever they stay readable. Some Latte accents are too faint for small text on the light base, so text uses darkened "ink" variants of the same hue, which are not official Catppuccin values. The same approach is used in the Resterm theme. Every text/background pair in the theme reaches at least 4.5:1 contrast. The color notes at the top of the theme file list which values are official.
+Official Latte colors are used wherever they stay readable. Some Latte accents are too faint for small text on the light base, so text uses darkened "ink" variants of the same hue, which are not official Catppuccin values. Every text/background pair in the theme reaches at least 4.5:1 contrast. The color notes at the top of the theme file list which values are official.
 
 ### Installation
 
