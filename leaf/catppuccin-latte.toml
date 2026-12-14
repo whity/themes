@@ -1,0 +1,122 @@
+# Catppuccin Latte for leaf
+# https://github.com/catppuccin/catppuccin — Latte palette
+#
+# Install: copy to ~/.config/leaf/themes/catppuccin-latte.toml, then run
+#   leaf --theme catppuccin-latte README.md
+# or set  theme = "catppuccin-latte"  in ~/.config/leaf/config.toml.
+#
+# Official Latte colors are used wherever they stay readable. Several Latte
+# accents are too faint for small text on the light base (yellow ~2.5:1,
+# green and peach ~3:1), so text-on-light uses darkened "ink" variants of the
+# same hue. Those are NOT official Catppuccin values:
+#   blue-ink  #1a56d0   (blue    #1e66f5)
+#   green-ink #27661a   (green   #40a02b)   green-fill #2e741f
+#   peach-ink #b34808   (peach   #fe640b)   inline code #a84207
+#   yellow-ink #8a5810  (yellow  #df8e1d)
+#   sapphire-ink #0a6a9e (sapphire #209fb5)
+#   red-ink   #b80d31   (red     #d20f39)
+#   mauve-ink #7a2fd6   (mauve   #8839ef)
+# Pale tints for status chips and highlights (also not official):
+#   blue #ccd8fa, green #d3e6cc, red #f6d5dc, yellow #f6e2c1
+#
+# Official neutrals: text #4c4f69, subtext1 #5c5f77, subtext0 #6c6f85,
+# overlay2 #7c7f93, overlay1 #8c8fa1, overlay0 #9ca0b0, surface2 #acb0be,
+# surface1 #bcc0cc, surface0 #ccd0da, crust #dce0e8, mantle #e6e9ef,
+# base #eff1f5.
+
+# leaf can't load .tmTheme files, so code blocks use a bundled syntect theme.
+base = "arctic"
+syntax = "InspiredGitHub"
+
+[ui]
+toc_bg = "#e6e9ef"
+toc_border = "#ccd0da"
+content_bg = "#eff1f5"
+scrollbar_track = "#ccd0da"
+scrollbar_thumb = "#9ca0b0"
+scrollbar_hover = "#1e66f5"
+status_bg = "#e6e9ef"
+status_separator = "#8c8fa1"
+status_brand_fg = "#eff1f5"
+status_brand_bg = "#1a56d0"
+status_filename_fg = "#4c4f69"
+status_filename_bg = "#ccd0da"
+status_watch_fg = "#27661a"
+status_watch_bg = "#d3e6cc"
+status_reloaded_fg = "#eff1f5"
+status_reloaded_bg = "#2e741f"
+status_search_fg = "#8a5810"
+status_search_bg = "#f6e2c1"
+status_success_fg = "#27661a"
+status_success_bg = "#d3e6cc"
+status_warning_fg = "#8a5810"
+status_error_fg = "#b80d31"
+status_error_bg = "#f6d5dc"
+status_shortcut_fg = "#5c5f77"
+status_percent_fg = "#1a56d0"
+status_dot_fg = "#8c8fa1"
+toc_hover_fg = "#4c4f69"
+toc_header_fg = "#5c5f77"
+toc_active_bg = "#ccd0da"
+toc_inactive_bg = "#e6e9ef"
+toc_accent = "#1e66f5"
+toc_index_inactive = "#5c5f77"
+toc_primary_active = "#4c4f69"
+toc_primary_inactive = "#5c5f77"
+toc_secondary_inactive = "#5c5f77"
+toc_secondary_text_active = "#4c4f69"
+toc_secondary_text_inactive = "#5c5f77"
+
+[markdown]
+search_highlight_bg = "#ccd8fa"
+search_match_bg = "#f6e2c1"
+code_gutter = "#5c5f77"
+blockquote_marker = "#8c8fa1"
+list_level_1 = "#27661a"
+list_level_2 = "#1a56d0"
+list_level_3 = "#7a2fd6"
+ordered_list = "#b34808"
+table_border = "#acb0be"
+table_separator = "#bcc0cc"
+table_header = "#1a56d0"
+table_cell = "#4c4f69"
+heading_1 = "#b80d31"
+heading_2 = "#b34808"
+heading_3 = "#27661a"
+heading_4 = "#1a56d0"
+heading_other = "#7a2fd6"
+heading_underline = "#bcc0cc"
+code_frame = "#acb0be"
+code_label = "#5c5f77"
+inline_code_fg = "#a84207"
+inline_code_bg = "#e6e9ef"
+rule = "#acb0be"
+link_icon = "#1a56d0"
+link_text = "#1a56d0"
+link_hover = "#0a6a9e"
+blockquote_text = "#5c5f77"
+text = "#4c4f69"
+strong_text = "#4c4f69"
+latex_inline_fg = "#7a2fd6"
+latex_inline_bg = "#e6e9ef"
+latex_block_fg = "#7a2fd6"
+mermaid_keyword = "#7a2fd6"
+mermaid_arrow = "#0a6a9e"
+mermaid_label = "#27661a"
+mermaid_block_fg = "#4c4f69"
+mark_fg = "#4c4f69"
+mark_bg = "#f6e2c1"
+task_checked = "#27661a"
+task_unchecked = "#5c5f77"
+alert_note = "#1a56d0"
+alert_tip = "#27661a"
+alert_important = "#7a2fd6"
+alert_warning = "#8a5810"
+alert_caution = "#b80d31"
+footnote_ref = "#1a56d0"
+footnote_text = "#5c5f77"
+
+[diff]
+file_separator_fg = "#4c4f69"
+tree_tag_change = "#8a5810"
+tree_tag_renamed = "#1a56d0"
