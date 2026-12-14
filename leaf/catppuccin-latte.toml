@@ -30,7 +30,7 @@ syntax = "InspiredGitHub"
 
 [ui]
 toc_bg = "#e6e9ef"
-toc_border = "#ccd0da"
+toc_border = "#7c7f93"
 content_bg = "#eff1f5"
 scrollbar_track = "#ccd0da"
 scrollbar_thumb = "#9ca0b0"
